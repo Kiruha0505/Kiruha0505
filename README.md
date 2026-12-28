@@ -19,7 +19,7 @@
 | | Проект | Что можно сделать |
 |:---:|:---|:---|
 | <img src="./assets/film.svg" width="38" alt=""> | **[Kinovod](https://github.com/Kiruha0505/kinovod)**<br>Python · Flask · SQLAlchemy | Найти фильм, поставить оценку и получить персональные рекомендации. |
-| <img src="./assets/map.svg" width="38" alt=""> | **[Интерактивная карта](https://github.com/Kiruha0505/metro-bars-map)**<br>JavaScript · Leaflet | Переключаться между наборами геоданных и искать объекты по названию. [Открыть карту ↗](https://kiruha0505.github.io/metro-bars-map/) |
+| <img src="./assets/map.svg" width="38" alt=""> | **[Интерактивная карта](https://github.com/Kiruha0505/metro-bars-map)**<br>JavaScript · Leaflet | Переключаться между наборами геоданных и искать объекты по названию. |
 | <img src="./assets/chart.svg" width="38" alt=""> | **[Аналитика продаж](https://github.com/Kiruha0505/dashboard-app)**<br>React · Recharts | Сравнить выручку, заказы и распределение по категориям на сгенерированных данных. |
 
 ## Технологии
