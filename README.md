@@ -1,6 +1,8 @@
-<img src="./assets/header.svg" width="100%" alt="Kiruha0505 — Full-stack developer. Python, TypeScript, Data visualization">
+<img src="./assets/header.svg" width="100%" alt="Kiruha0505 — Full-stack developer. Python, TypeScript, React, FastAPI">
 
-Разрабатываю веб-приложения на **Python и TypeScript**. Моя основная тема — визуализация данных. В своих проектах я связываю обработку данных на сервере с интерактивными картами, графиками и поиском.
+Я **фулстек-разработчик**. Отвечаю за полный цикл разработки веб-приложений — от выбора архитектуры до запуска и сопровождения.
+
+Проектирую базы данных и API, пишу серверную логику на **Python** и разрабатываю интерфейсы на **React и TypeScript**. Автоматизирую тестирование и сборку, настраиваю развёртывание в **Docker** и мониторинг сервисов.
 
 ## [LogVision 3D](https://github.com/Kiruha0505/LogVision3D) · Анализ логов
 
